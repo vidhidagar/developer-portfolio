@@ -28,3 +28,8 @@ See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my study plan.
 ## Progress Tracker
 
 See [PROGRESS.md](./PROGRESS.md) for coursework and practice progress.
+
+## Portfolio Documents
+- [View My Resume (PDF)](./my_resume_v2.pdf)
+- [Coding Progress Tracker](./PROGRESS.md)
+- [6-Semester Learning Roadmap](./LEARNING_ROADMAP.md)
